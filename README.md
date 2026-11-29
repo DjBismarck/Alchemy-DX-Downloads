@@ -4,17 +4,17 @@
 
 Alchemy DX evolucionó a **Alchemy DX2 LAB**: una suite para organizar bibliotecas, preparar crates y exportaciones USB/SD, crear playlists de eventos, editar metadatos y respaldar tu música y biblioteca de Serato.
 
-## Versión actual: 1.0 — build 1184
+## Versión actual: 1.0 — build 1192
 
-**Beta estable en la etapa final de pruebas previa al lanzamiento oficial.** Disponible para **Apple Silicon (ARM64)** y en instalador **Universal (Apple Silicon e Intel)**, con **macOS 14 Sonoma o posterior**. **La versión Intel está en pruebas.** Interfaz en **español e inglés**.
+**Beta estable en la etapa final de pruebas previa al lanzamiento oficial.** Esta build está disponible para **Apple Silicon (ARM64)**, con **macOS 14 Sonoma o posterior**. Interfaz en **español e inglés**.
 
-Elige **ARM64** si tu Mac tiene chip Apple, o **Universal** si tiene procesador Intel. Las publicaciones anteriores se conservan como historial.
+Para Mac Intel se conserva la **Universal 1184**, en pruebas y sin las correcciones de la 1192. Las publicaciones anteriores se conservan como historial.
 
-[**Descargar Alchemy DX2 LAB 1.0 Beta — build 1184 (ARM64)**](https://github.com/DjBismarck/Alchemy-DX-Downloads/releases/download/v1.0.0-lab-build1184/Alchemy.DX2.LAB.1.0.Beta.build.1184.dmg)
+[**Descargar Alchemy DX2 LAB 1.0 Beta — build 1192 (ARM64)**](https://github.com/DjBismarck/Alchemy-DX-Downloads/releases/download/v1.0.0-lab-build1192/Alchemy.DX2.LAB.1.0.Beta.build.1192.dmg)
 
-[**Descargar build 1184 Universal — Apple Silicon e Intel (Intel en pruebas)**](https://github.com/DjBismarck/Alchemy-DX-Downloads/releases/download/v1.0.0-lab-build1184/Alchemy.DX2.LAB.1.0.Beta.build.1184.Universal.dmg)
+[Descarga anterior para Intel: Universal 1184 (en pruebas)](https://github.com/DjBismarck/Alchemy-DX-Downloads/releases/download/v1.0.0-lab-build1184/Alchemy.DX2.LAB.1.0.Beta.build.1184.Universal.dmg)
 
-[Ver novedades e instrucciones de esta versión](https://github.com/DjBismarck/Alchemy-DX-Downloads/releases/tag/v1.0.0-lab-build1184)
+[Ver novedades e instrucciones de esta versión](https://github.com/DjBismarck/Alchemy-DX-Downloads/releases/tag/v1.0.0-lab-build1192)
 
 ## Las ocho herramientas
 
@@ -31,21 +31,19 @@ Elige **ARM64** si tu Mac tiene chip Apple, o **Universal** si tiene procesador 
 
 Las listas de Spotify y Apple Music se utilizan para preparar playlists: no se ofrece descarga de música desde esos servicios.
 
-## Novedades del build 1184
+## Novedades del build 1192
 
-- **Tags abre correctamente con monitor externo:** corregido el bloqueo que podía ocurrir al iniciar LAB directamente en Tags en español. Los filtros se adaptan al ancho disponible.
-- **Más fluidez al redimensionar Tags:** el informe documenta más del doble de fluidez en los escenarios medidos, también con bibliotecas grandes. El resultado depende del equipo.
-- **Ocultar LAB sin cierres inesperados:** corregido el cierre que podía ocurrir al ocultar la aplicación mientras terminaba de cerrarse una hoja o panel.
-- **Library Manager más sólido:** barra lateral de Salud y «Lo que tocas» más estable, con filas visibles y un indicador mientras se calculan los conteos.
-- **Diagnóstico de bloqueos:** el informe identifica cuánto duró la falta de respuesta, en qué herramienta ocurrió y dónde se detuvo; también recoge avisos de macOS.
-- **Controles más legibles:** los botones de lote de Tags se adaptan a letra grande y ventanas pequeñas; mejoras en el Historial de Tags y Ajustes de Library Manager, y textos de almacenamiento en inglés uniformes.
-- **Desde la beta 1166:** scratch con videos, mezclas largas y formatos de audio; ondas de archivos largos que se dibujan progresivamente; Riddims en Tags; Ajustes → Almacenamiento; ancho de columnas con doble clic y letras sueltas que ya no cambian de canción.
+- **Duplicate Finder y Serato:** ahora puedes apartar una copia aunque ambas estén en tus crates. La copia que conservas ocupa el mismo lugar en los crates y suma las reproducciones de ambas.
+- **Respaldo y Deshacer:** antes de cambiar la biblioteca se guarda una copia de la base de Serato; Deshacer recupera el archivo apartado y el estado anterior de los crates.
+- **Protecciones:** Serato debe estar cerrado. Solo se aplica a copias idénticas del mismo disco; si la copia que se apartaría tiene cues o datos distintos, no se modifica.
+- **Tags y estabilidad:** arreglos internos y mejoras de estabilidad, manteniendo la interfaz y los manuales ilustrados existentes.
+- Se conservan las mejoras de la 1184 para Tags con monitor externo, ocultar la app, Library Manager y diagnóstico de bloqueos.
 
-## Pruebas documentadas de la beta 1184
+## Pruebas documentadas de la beta 1192
 
-**1.764 pruebas automáticas sin fallos · 850 clics de recorrido por la aplicación sin cierres · exportación USB idéntica byte a byte con tres motores.**
+**1.780 pruebas automáticas sin fallos · 824 clics de recorrido por la aplicación sin cierres · exportación USB idéntica byte a byte con tres motores.**
 
-Estas cifras proceden del informe de esta build. Describen los escenarios probados y no garantizan ausencia de errores en todas las configuraciones. La distribución Universal incluye Intel, que continúa en pruebas.
+Resultados del informe de esta build, fechado el 28 de noviembre de 2026. Describen los escenarios probados y no garantizan ausencia de errores en todas las configuraciones.
 
 ## Manuales ilustrados y comprobación del instalador
 
@@ -54,16 +52,16 @@ Estas cifras proceden del informe de esta build. Describen los escenarios probad
 
 Los manuales muestran capturas de la **build 1166** y explican las ocho herramientas, los botones, los pasos y los atajos. Consulta las notas de la 1184 para los cambios posteriores.
 
-En los archivos de la publicación encontrarás también los **SHA-256 de ARM64 y Universal** para comprobar la integridad de tu descarga. Los archivos de sumas conservan los nombres originales de los instaladores; GitHub sustituye los espacios y paréntesis por puntos al descargarlos.
+En los archivos de la publicación encontrarás también el **SHA-256 de ARM64 1192**; el de Universal 1184 permanece en su publicación anterior para comprobar la integridad de tu descarga. Los archivos de sumas conservan los nombres originales de los instaladores; GitHub sustituye los espacios y paréntesis por puntos al descargarlos.
 
-[Ver todas las novedades e instrucciones en español e inglés](https://github.com/DjBismarck/Alchemy-DX-Downloads/releases/tag/v1.0.0-lab-build1184)
+[Ver todas las novedades e instrucciones en español e inglés](https://github.com/DjBismarck/Alchemy-DX-Downloads/releases/tag/v1.0.0-lab-build1192)
 
 LAB es una aplicación aparte; no sustituye automáticamente a Alchemy DX 1.3 ni a las otras aplicaciones individuales.
 
 ## Instalar y empezar
 
 1. En Apple  → **Acerca de esta Mac**, comprueba si tienes un chip Apple o procesador Intel y **macOS 14 o posterior**.
-2. Descarga el **.dmg** del build 1184 desde el enlace de arriba.
+2. Descarga el **.dmg** del build 1192 desde el enlace de arriba.
 3. Cierra LAB si está abierta. Abre el DMG y arrastra **Alchemy DX2 LAB** a **Aplicaciones**. Sustituye una instalación anterior de LAB si corresponde.
 4. Antes del primer uso, lee **«LEER PRIMERO – Atención beta testers»** y las instrucciones incluidas en el instalador.
 5. Abre la aplicación desde Aplicaciones. Cierra **Serato DJ y Rekordbox** antes de utilizar herramientas que escriban en tu biblioteca.
@@ -75,7 +73,7 @@ La aplicación está firmada localmente y **no está notarizada por Apple**. Si 
 
 ## Condiciones de esta beta
 
-**La beta build 1184 funciona hasta el 11 de enero de 2027.** Al caducar, las herramientas que escriben en Serato, en tus discos o en tus archivos dejan de funcionar hasta instalar una nueva versión; no se borran tus datos.
+**La beta build 1192 funciona hasta el 11 de enero de 2027.** Al caducar, las herramientas que escriben en Serato, en tus discos o en tus archivos dejan de funcionar hasta instalar una nueva versión; no se borran tus datos.
 
 Aunque esta publicación corresponde a la beta estable actual, sigue siendo software beta y puede presentar errores. Haz copias de seguridad de tu música y biblioteca de Serato, revisa las operaciones propuestas y prueba las exportaciones en tu equipo antes de usarlas en una presentación.
 
